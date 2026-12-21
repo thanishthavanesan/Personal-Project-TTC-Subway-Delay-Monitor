@@ -17,13 +17,6 @@ Interactive Power BI report and SQLite validation for TTC subway delays (Jan 202
 
 <img width="1536" height="868" alt="{CE57329D-397D-40B1-9DD4-D9B495DC1EA5}" src="https://github.com/user-attachments/assets/fad9449d-f099-4cf4-ac0d-9af7cc1df563" />
 
-### Dashboard Overview
-<img width="1524" height="856" alt="TTC Subway Delay Monitor Overview" src="https://github.com/user-attachments/assets/4053e516-3ece-4500-bb22-076060e098ec" />
-
-### Additional Views & Validation
-<img width="1531" height="852" alt="View 2" src="https://github.com/user-attachments/assets/874dd302-460c-4b83-a9d5-e00a54f01872" />
-<img width="1528" height="867" alt="View 3" src="https://github.com/user-attachments/assets/5e234328-9a83-4a11-96ab-733b411c781d" />
-<img width="1536" height="868" alt="View 4" src="https://github.com/user-attachments/assets/fad9449d-f099-4cf4-ac0d-9af7cc1df563" />
 
 ## Repository Files
 - `powerbi/ttc_delays_since_2025.pbix`

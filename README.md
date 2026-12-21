@@ -15,7 +15,12 @@ Interactive Power BI report and SQLite validation for TTC subway delays (Jan 202
 
 <img width="1536" height="868" alt="TTC Subway Delay Monitor - Additional View" src="https://github.com/user-attachments/assets/fad9449d-f099-4cf4-ac0d-9af7cc1df563" />
 
-## Data Notes
+## SQL Validation (`sql/queries.sql`)
+Used SQLite to independently validate the raw City of Toronto CSV before visualizing in Power BI:
+- **Total Incident & Delay Check:** Filtered to `min_delay > 0` using `COUNT(*)` and `SUM(min_delay)` to confirm **17,296** incidents and **131,842** total delay minutes (**2,197.37** hours)—matching the Power BI KPI cards exactly.
+- **Top 10 Delayed Stations:** Grouped by `station`, ordered by `total_minutes DESC`, and limited to the top 10 to verify the highest-delay stations shown in the bar chart.
+
+## Notes
 - Filtered out zero-minute delay records (`min_delay > 0`) and excluded blank/non-subway surface routes (e.g., `504 KING`) via the `Line` slicer.
 - Core KPIs in Power BI match the SQLite aggregation queries in `sql/queries.sql` exactly.
 
